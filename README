@@ -1,0 +1,2 @@
+Concevoir et prototyper une plateforme modulaire de jeu « battle royale » grandeur nature utilisant des armes à infrarouge (sans projectile), des effets sonores, gilet avec capteurs pour la détection des impacts, des drones pour la gestion des zones/événements, des smartphones (app mobile) pour l’interface joueur et l’activation des équipements, et des RFID/NFC pour l’interaction avec l’environnement
+(loot, portes, points de contrôle, magasins). Le scope couvre un POC fonctionnel suivi d’un prototype.
